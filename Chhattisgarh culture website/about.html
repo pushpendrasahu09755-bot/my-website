@@ -1,0 +1,102 @@
+<!-- फाइल का नाम: about.html -->
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>हमारे बारे में - छत्तीसगढ़ की संस्कृति</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ======================= हेडर (Back बटन वाला) ======================= -->
+    <header>
+        <nav>
+            <div class="logo-container">
+                <div class="logo-img">
+                    <img src="images/web logo.png" alt="छत्तीसगढ़ संस्कृति लोगो">
+                </div>
+                <span class="site-title">छत्तीसगढ़ की संस्कृति</span>
+            </div>
+            
+            <button onclick="history.back();" class="back-button" title="Go back to previous page">
+                <svg class="back-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 8 8 12 12 16"></polyline>
+                    <line x1="16" y1="12" x2="8" y2="12"></line>
+                </svg>
+                <span>Back</span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ======================= पेज का मुख्य कंटेंट ======================= -->
+    <main>
+        <!-- यह सेक्शन आपकी बताई हुई वेबसाइट जैसा टाइटल बनाएगा -->
+        <section class="page-hero">
+            <h1>ABOUT US</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / About Us
+            </div>
+        </section>
+
+        <!-- यहाँ आप अपनी वेबसाइट के बारे में लिखेंगे -->
+        <section class="about-content">
+            <h2>हमारी कहानी</h2>
+            <p>
+                यह वेबसाइट छत्तीसगढ़ की समृद्ध और जीवंत संस्कृति को डिजिटल दुनिया में लाने का एक प्रयास है। हमारा उद्देश्य छत्तीसगढ़ के हर जिले की अनूठी परंपराओं, लोक कलाओं, त्योहारों और ऐतिहासिक धरोहरों को एक मंच पर प्रस्तुत करना है, ताकि दुनिया भर के लोग इस खूबसूरत राज्य की सांस्कृतिक गहराई को जान सकें।
+            </p>
+            <p>
+                हमारा मानना है कि संस्कृति ही किसी भी क्षेत्र की आत्मा होती है। इस प्लेटफॉर्म के माध्यम से, हम पर्यटकों, छात्रों और संस्कृति प्रेमियों के लिए एक विश्वसनीय स्रोत बनना चाहते हैं। यहाँ प्रस्तुत जानकारी विभिन्न जिलों की स्थानीय विशेषताओं पर आधारित है, जिसे सरल और आकर्षक तरीके से दिखाया गया है।
+            </p>
+            
+            <h3>हमारा मिशन</h3>
+            <p>
+                हमारा मिशन छत्तीसगढ़ की सांस्कृतिक विरासत को संरक्षित करना और उसे बढ़ावा देना है। हम चाहते हैं कि आने वाली पीढ़ियाँ अपनी जड़ों से जुड़ी रहें और अपनी परंपराओं पर गर्व करें।
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- ======================= फुटर (आपकी वेबसाइट जैसा) ======================= -->
+    <footer id="contact">
+        <div class="footer-container">
+
+            <!-- Quick Links -->
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="about.html">About Us</a></li> 
+                </ul>
+            </div>
+    
+            <!-- Related Websites -->
+            <div class="footer-section">
+                <h4>Related Websites</h4>
+                <ul>
+                    <li><a href="https://www.chhattisgarhtourism.co.in/" target="_blank">Chhattisgarh Tourism</a></li>
+                    <li><a href="https://www.incredibleindia.org/" target="_blank">Incredible India</a></li>
+                </ul>
+            </div>
+    
+            <!-- Policies -->
+            <div class="footer-section">
+                <h4>Policies</h4>
+                <ul>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                <li><a href="disclaimer.html">Disclaimer</a></li>
+                </ul>
+            </div>
+    
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Culture of Chhattisgarh. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <script src="districts.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

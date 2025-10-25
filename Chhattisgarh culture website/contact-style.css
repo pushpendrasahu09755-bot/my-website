@@ -1,0 +1,148 @@
+/* ========================================= */
+/*        Contact Page Specific Styles       */
+/* ========================================= */
+
+.contact-section {
+    background-color: #ffffff;
+    padding: 1.5rem; /* मोबाइल पर बेहतर फ़िट के लिए पैडिंग कम की गई */
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.986);
+    margin-top: 2rem;
+}
+
+.contact-container {
+    display: flex;
+    gap: 1.5rem; /* गैप कम किया गया */
+    flex-wrap: wrap;
+}
+
+/* बाईं ओर की जानकारी */
+.contact-info {
+    flex: 1;
+    min-width: 250px; /* min-width समायोजित किया गया */
+}
+
+/* हेडिंग (H3) का स्टाइल बदला गया है */
+.contact-info h3, .contact-form-container h3 {
+    font-size: clamp(1.4rem, 5vw, 1.6rem); /* फ़ॉन्ट साइज़ समायोजित किया गया */
+    color: #333;
+    margin-bottom: 1.5rem;
+    border-bottom: 3px solid #e40000;
+    padding-bottom: 0.8rem;
+    display: inline-block;
+    font-weight: bold;
+    word-wrap: break-word;
+}
+
+.info-item {
+    margin-bottom: 1.5rem;
+}
+
+.info-item p {
+    margin: 0.2rem 0;
+    color: #555;
+    line-height: 1.5;
+    font-size: 0.95rem; /* फ़ॉन्ट साइज़ समायोजित किया गया */
+    word-wrap: break-word;
+}
+
+.info-item p strong {
+    color: #000;
+}
+
+/* दाईं ओर का फॉर्म */
+.contact-form-container {
+    flex: 2;
+    min-width: 280px; /* min-width समायोजित किया गया */
+}
+
+/* फॉर्म को टारगेट करने के लिए सेलेक्टर बदला गया है */
+.contact-form-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem; /* गैप कम किया गया */
+}
+
+.checkbox-group {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); /* चेकबॉक्स के लिए जगह समायोजित की गई */
+    gap: 0.5rem; /* गैप कम किया गया */
+    margin-bottom: 0.8rem;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem; /* फ़ॉन्ट साइज़ समायोजित किया गया */
+}
+
+.input-group {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.input-group input {
+    flex: 1;
+    min-width: 140px; /* न्यूनतम चौड़ाई समायोजित की गई */
+}
+
+/* इनपुट और टेक्स्ट एरिया का डिज़ाइन बदला गया है */
+.contact-form-container form input[type="text"],
+.contact-form-container form input[type="email"],
+.contact-form-container form textarea {
+    width: 100%;
+    padding: 10px; /* पैडिंग कम की गई */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.95rem; /* फ़ॉन्ट साइज़ समायोजित किया गया */
+    font-family: 'Arial', sans-serif;
+    background-color: #f9f9f9;
+    transition: all 0.3s ease;
+}
+
+.contact-form-container form input:focus,
+.contact-form-container form textarea:focus {
+    outline: none;
+    border-color: #e40000;
+    background-color: #fff;
+    box-shadow: 0 0 8px rgba(228, 0, 0, 0.2);
+}
+
+/* Send बटन का डिज़ाइन बदला गया है */
+.send-button {
+    background-color: #e40000;
+    color: white;
+    border: none;
+    padding: 10px 20px; /* बटन का साइज़ समायोजित किया गया */
+    border-radius: 4px;
+    font-size: 0.95rem; /* फ़ॉन्ट साइज़ समायोजित किया गया */
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    align-self: flex-start;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* हॉवर इफेक्ट केवल नॉन-टच डिवाइस के लिए */
+@media (hover: hover) and (pointer: fine) {
+    .send-button:hover {
+        background-color: #c00000;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+}
+
+/* मोबाइल मीडिया क्वेरी (contact-style.css के लिए विशिष्ट) */
+@media (max-width: 600px) {
+    .contact-container {
+        gap: 1rem;
+    }
+    .contact-info, .contact-form-container {
+        min-width: 100%; /* छोटे स्क्रीन पर पूरी चौड़ाई लें */
+    }
+    .checkbox-group {
+        grid-template-columns: 1fr; /* चेकबॉक्स को एक कॉलम में स्टैक करें */
+    }
+}

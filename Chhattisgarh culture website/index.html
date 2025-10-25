@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>छत्तीसगढ़ की संस्कृति</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo-container">
+                <div class="logo-img">
+                    <img src="images/web logo.png" alt="छत्तीसगढ़ संस्कृति लोगो">
+                </div>
+                <span class="site-title">छत्तीसगढ़ की संस्कृति</span>
+            </div>
+            
+            <!-- Search Bar with Button -->
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="जिला खोजें..." autocomplete="off">
+                <button id="searchButton" class="search-btn" title="Search">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <div id="searchResults" class="search-results"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>छत्तीसगढ़ की सांस्कृतिक धरोहर</h1>
+            <p>भारत का हृदय, छत्तीसगढ़, अपनी समृद्ध जनजातीय संस्कृति, लोक कला और परंपराओं के लिए जाना जाता है।</p>
+        </section>
+
+        <section class="district-list" id="districtSection">
+            <h2>छत्तीसगढ़ के जिले</h2>
+            <div class="grid-container" id="districtGrid"></div>
+            <div id="noResultsMessage" style="display: none; text-align: center; padding: 2rem; font-size: 1.2rem;">कोई जिला नहीं मिला।</div>
+        </section>
+
+    </main>
+
+    <!-- ======================= फुटर ======================= -->
+<footer id="contact">
+    <div class="footer-container">
+        
+        <!-- Quick Links -->
+        <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#districtSection" id="allDistrictsLink">All Districts</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="about.html">About Us</a></li> <!-- Add link when page is ready -->
+            </ul>
+        </div>
+
+        <!-- Related Websites -->
+        <div class="footer-section">
+            <h4>Related Websites</h4>
+            <ul>
+                <li><a href="https://www.chhattisgarhtourism.co.in/" target="_blank">Chhattisgarh Tourism</a></li>
+                <li><a href="https://www.incredibleindia.org/" target="_blank">Incredible India</a></li>
+            </ul>
+        </div>
+
+        <!-- Policies -->
+        <div class="footer-section">
+            <h4>Policies</h4>
+            <ul>
+                <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                <li><a href="disclaimer.html">Disclaimer</a></li>
+            </ul>
+        </div>
+
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 Culture of Chhattisgarh. All rights reserved.</p>
+    </div>
+</footer>
+<!-- ======================= फुटर का अंत ======================= -->
+    
+    <script src="districts.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

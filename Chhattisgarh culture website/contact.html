@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>हमसे संपर्क करें - छत्तीसगढ़ की संस्कृति</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- कॉन्टैक्ट पेज के लिए अलग CSS फाइल -->
+    <link rel="stylesheet" href="contact-style.css">
+</head>
+<body>
+
+    <!-- ======================= हेडर (Back बटन वाला) ======================= -->
+    <header>
+        <nav>
+            <div class="logo-container">
+                <div class="logo-img">
+                    <img src="images/web logo.png" alt="छत्तीसगढ़ संस्कृति लोगो">
+                </div>
+                <span class="site-title">छत्तीसगढ़ की संस्कृति</span>
+            </div>
+            
+            <button onclick="history.back();" class="back-button" title="Go back to previous page">
+                <svg class="back-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="10"></circle>
+    <polyline points="12 8 8 12 12 16"></polyline>
+    <line x1="16" y1="12" x2="8" y2="12"></line>
+                </svg>
+                <span>Back</span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ======================= पेज का मुख्य कंटेंट ======================= -->
+    <main>
+        <section class="page-hero">
+            <h1>CONTACT US</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / Contact Us
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="contact-container">
+                
+                <!-- बाईं ओर की जानकारी (Reach Out) -->
+                <div class="contact-info">
+                    <h3>हमसे जुड़ें (Reach Out)</h3>
+                    <div class="info-item">
+                    <!-- <p><strong>ईमेल (Email)</strong></p> 
+                        <p>sahuji4252@gamil.com</p>
+                    </div> -->
+                    <div class="info-item">
+                        <p><strong>हमसे संपर्क करने का सबसे अच्छा तरीका नीचे की ओर दिया गया पूछताछ फॉर्म है।</strong></p>
+                        <p>हम आपके सभी सवालों और सुझावों का स्वागत करते हैं और जल्द से जल्द जवाब देने का प्रयास करेंगे।</p>
+                    </div>
+                    
+                    <!-- पता रखना अच्छा है, यह भरोसा बढ़ाता है -->
+                    <div class="info-item">
+                        
+                    </div>
+                </div>
+
+                <!-- नीच की ओर का फॉर्म (Inquire About) -->
+                <div class="contact-form-container">
+                    <h3>पूछताछ करें (Inquire About)</h3>
+                    <!-- ======================= नया और काम करने वाला फॉर्म ======================= -->
+    
+    <!-- FormSubmit.co का उपयोग करके फॉर्म सेट करें -->
+    <form action="https://formsubmit.co/sahuji4252@gmail.com" method="POST">
+        
+        <!-- फॉर्म के फील्ड्स (इनमें कोई बदलाव नहीं है) -->
+        <div class="checkbox-group">
+            <label><input type="checkbox" name="inquiry_type" value="general_inquiry"> सामान्य पूछताछ</label>
+            <label><input type="checkbox" name="inquiry_type" value="suggestion"> वेबसाइट में सुधार हेतु सुझाव</label>
+            <label><input type="checkbox" name="inquiry_type" value="share_info"> कोई जानकारी साझा करने हेतु (कहानी, फोटो, आदि)</label>
+            <label><input type="checkbox" name="inquiry_type" value="correction"> जानकारी में सुधार हेतु</label>
+            <label><input type="checkbox" name="inquiry_type" value="other"> अन्य विषय</label>
+        </div>
+        
+        <div class="input-group">
+            <input type="text" id="name" name="name" placeholder="आपका नाम*" required>
+            <input type="text" id="surname" name="surname" placeholder="आपका उपनाम*" required>
+        </div>
+        
+        <input type="text" id="organization" name="organization" placeholder="संस्था (यदि कोई हो)">
+        <input type="email" id="email" name="email" placeholder="ईमेल पता*" required>
+        
+        <textarea id="comments" name="comments" rows="5" placeholder="आपकी टिप्पणी या सवाल..."></textarea>
+        
+        <!-- FormSubmit का बिल्ट-इन CAPTCHA (यह अपने आप काम करेगा) -->
+        <input type="hidden" name="_captcha" value="true">
+        
+        <!-- सफल सबमिशन के बाद यूजर को कहाँ भेजना है -->
+        <input type="hidden" name="_next" value="https://your-website-url/thank-you.html">
+
+        <button type="submit" class="send-button">Send</button>
+    </form>
+</div>
+<!-- ======================= फॉर्म का अंत ======================= -->
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- ======================= फुटर (आपकी वेबसाइट जैसा) ======================= -->
+    <footer id="contact-section">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Related Websites</h4>
+                <ul>
+                    <li><a href="https://www.chhattisgarhtourism.co.in/" target="_blank">Chhattisgarh Tourism</a></li>
+                    <li><a href="https://www.incredibleindia.org/" target="_blank">Incredible India</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Policies</h4>
+                <ul>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="disclaimer.html">Disclaimer</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Culture of Chhattisgarh. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

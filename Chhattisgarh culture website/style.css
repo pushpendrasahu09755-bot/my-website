@@ -1,0 +1,684 @@
+/* ========================================= */
+/*          1. General & Root Styles         */
+/* ========================================= */
+:root {
+    --color: #2c3e50;
+    --accent-color: #f39c12;
+    --background-gradient: linear-gradient(to bottom, #e0f7fa, #b2ebf2);
+    --text-color: #333;
+    --light-text-color: #fff;
+    --header-font: 'Georgia', serif;
+    --body-font: 'Arial', sans-serif;
+}
+
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: clamp(14px, 1.5vw, 16px);
+    scroll-behavior: smooth; /* Smooth scroll for anchor links */
+}
+
+body {
+    font-family: 'Arial', system-ui, -apple-system, Segoe UI, Roboto, 'Noto Sans', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    color: #000000;
+    background: linear-gradient(to bottom, #f9a8258e, #00c8ff83);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex-grow: 1;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem;
+    animation: slideInUp ease 0.4s;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+}
+
+/* ========================================= */
+/*          2. Header & Footer               */
+/* ========================================= */
+header {
+    width: 100%;
+    background-color: #e011ac;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.8);
+    border-bottom: 3px solid #ddd;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* ========================================= */
+/*          Footer Styles                    */
+/* ========================================= */
+
+footer {
+    padding: 2.5rem 1rem 0 1rem;
+    width: 100%;
+    margin-top: 2rem;
+    background-color: #e011ac;
+    color: #f0f0f0;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.8);
+    text-align: center;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 1.5rem; /* Increased gap slightly for better spacing */
+}
+
+.footer-section {
+    flex: 1 1 200px; /* Allow items to grow and shrink with a base width */
+}
+
+.footer-section h4 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    color: #ffffff;
+    border-bottom: 2px solid #f39c12;
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 0.75rem;
+}
+
+.footer-section ul a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .footer-section ul a:hover {
+        color: #f39c12;
+        text-decoration: underline;
+        padding-left: 5px;
+    }
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 1rem;
+    margin-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.footer-bottom p {
+    margin: 0;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+nav {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* Allow items to wrap on smaller screens */
+    gap: 1rem;
+}
+
+/* ========================================= */
+/*          3. Logo Container                */
+/* ========================================= */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.logo-container .logo-img img {
+    height: clamp(3rem, 5vw, 4.5rem);
+    width: auto;
+    transition: transform 0.4s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .logo-container .logo-img:hover img {
+        transform: scale(1.1);
+    }
+}
+
+.logo-container .site-title {
+    font-size: clamp(1.2rem, 3vw, 1.5rem);
+    font-weight: bold;
+    color: #333;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .logo-container .site-title:hover {
+        color: #ffffff;
+    }
+}
+
+/* ========================================= */
+/*          4. Search Bar Styles             */
+/* ========================================= */
+.search-container {
+    position: relative;
+    display: flex;
+    flex-grow: 1; /* Allow search to take available space */
+    max-width: 450px;
+    min-width: 250px;
+}
+
+#searchInput {
+    width: 100%; /* Make input take full width of container */
+    padding: 0.7rem 1rem;
+    border: 2px solid #fff;
+    border-radius: 25px;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s ease;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+#searchInput:focus {
+    border-color: #f39c12;
+    box-shadow: 0 0 10px rgba(243, 156, 18, 0.5);
+    background-color: #fff;
+}
+
+.search-btn {
+    background: transparent; /* बैकग्राउंड को पारदर्शी किया */
+    border: none;            /* बॉर्डर हटा दिया */
+    box-shadow: none;        /* परछाई हटा दी */
+    border-radius: 50%;
+    width: 2.8rem;
+    height: 2.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-left: -3rem; /* यह वैसे ही रहेगा */
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .search-btn:hover svg {
+        stroke: #f39c12; /* माउस ले जाने पर आइकॉन का रंग ऑरेंज हो जाएगा */
+    }
+}
+
+.search-btn svg {
+    stroke: #555; /* आइकॉन का रंग गहरा ग्रे किया */
+    stroke-width: 2;   /* लाइन को थोड़ा पतला किया */
+    transition: stroke 0.3s ease; /* रंग बदलने पर स्मूथ इफेक्ट के लिए */
+}
+
+.search-results {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: white;
+    border: 2px solid #f39c12;
+    border-radius: 10px;
+    margin-top: 0.5rem;
+    max-height: 18.75rem;
+    overflow-y: auto;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: none;
+    z-index: 1000;
+}
+
+.search-results.show {
+    display: block;
+}
+
+.search-result-item {
+    padding: 0.8rem 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    border-bottom: 1px solid #eee;
+    color: #333;
+    text-decoration: none;
+    display: block;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .search-result-item.active,
+    .search-result-item:hover {
+        background-color: #f39c12;
+        color: white;
+    }
+}
+
+.search-result-item:last-child {
+    border-bottom: none;
+}
+
+.no-results {
+    padding: 1rem;
+    text-align: center;
+    color: #666;
+    font-style: italic;
+}
+
+/* ========================================= */
+/*          5. Back Button (District Pages)  */
+/* ========================================= */
+.back-button {
+    font-weight: bold;
+    font-size: 0.9rem;
+    color: #000000;
+    text-decoration: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem 0.8rem;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    border: 0.5px solid rgb(255, 255, 255);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .back-button:hover {
+        background-color: rgba(255, 255, 255, 0.3);
+        box-shadow: 0 4px 8px rgb(253, 156, 0);
+        transform: scale(1.1);
+    }
+}
+
+.back-icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    fill: #6d99eb;
+}
+
+.back-button span {
+    margin-left: 0.4rem;
+}
+
+/* ========================================= */
+/*          6. Hero Section (Homepage)       */
+/* ========================================= */
+.hero {
+    font-weight: bold;
+    text-align: center;
+    padding: clamp(2rem, 8vw, 4rem) 1rem;
+    background-color: rgba(5, 166, 177, 0.9);
+    border: 3px solid #ffffff;
+    border-radius: 15px;
+    color: #fff;
+    margin: 2rem 0;
+    box-shadow: 0 8px 20px rgb(55, 128, 165);
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 8vw, 4.5rem);
+    color: #f39c12;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: clamp(0.9rem, 2.1vw, 1.2rem);
+    color: #f0f0f0;
+    max-width: 600px;
+    margin: 0 auto;
+    font-family: 'Georgia', serif;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+
+/* ========================================= */
+/*          7. Grid Container (Homepage)     */
+/* ========================================= */
+.district-list h2 {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    color: #333;
+}
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); 
+    gap: 0.75rem;
+    align-items: stretch;
+}
+
+.grid-item {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: #333;
+    border: 1px solid #eee;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.grid-item.hidden {
+    display: none;
+}
+
+/* ================== यहाँ बदलाव किया गया है ================== */
+.grid-item-image-placeholder {
+    height: 8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(0.7rem, 2vw, 0.7rem);
+    text-align: center;
+    padding: 0.5rem;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.541);
+    text-transform: uppercase;
+    background-color: #f0f0f0; /* Fallback color */
+    margin: 0.5rem;          /* सफ़ेद कार्ड के अंदर चारों तरफ जगह बनाता है */
+    border-radius: 6px;      /* रंगीन बॉक्स के कोनों को गोल करता है */
+    width: auto;             /* मार्जिन को सही ढंग से काम करने देता है */
+    border-bottom: none;     /* पुरानी लाइन को हटाता है */
+}
+/* ========================================================== */
+
+.grid-item-details {
+    padding: 0.6rem; 
+    text-align: center; 
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.grid-item-title {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 0.5rem;
+}
+
+.grid-item-description {
+    font-size: 0.875rem;
+    color: #555;
+    line-height: 1.4;
+    margin-bottom: 1rem;
+    flex-grow: 1;
+}
+
+.grid-item-view-btn {
+    display: block;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background-color: #f39c12;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    text-align: center;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: auto;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .grid-item-view-btn:hover {
+        background-color: #e67e22;
+        transform: translateY(-2px);
+    }
+}
+
+/* ========================================= */
+/*          8. District Page Styles          */
+/* ========================================= */
+.district-page {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 1.5rem; /* Adjusted padding */
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.986);
+}
+
+.district-page h1, .district-page h2, .district-page h3 {
+    word-wrap: break-word; /* Ensure long words don't overflow */
+}
+
+.district-page h1, .district-page h2 {
+    font-size: clamp(1.5rem, 5vw, 2rem);
+    padding: 0.5rem 0.9rem;
+    background-color: #01b7ff5b;
+    color: #161615;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+}
+
+.district-page h3 {
+    font-size: clamp(1.2rem, 4vw, 1.5rem);
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    border-bottom: 1.5px solid #f39c12;
+    padding-bottom: 0.5rem;
+}
+
+.district-page ul, .district-page ol {
+    list-style-position: inside;
+    padding-left: 20px;
+}
+
+.district-page p, .district-page li {
+    word-wrap: break-word;
+    font-size: 1rem;
+}
+
+/* ========================================= */
+/*          9. Modal & Gallery               */
+/* ========================================= */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(8.125rem, 1fr)); /* Use auto-fit here too */
+    gap: 1rem;
+}
+
+.gallery-image {
+    width: 100%;
+    height: 9.375rem;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s, opacity 0.3s;
+    border: 3px solid #fff;
+    box-shadow: 0 4px 8px rgb(252, 193, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .gallery-image:hover {
+        transform: scale(1.05);
+        opacity: 0.8;
+        box-shadow: 0 4px 8px rgb(1, 202, 252);
+    }
+}
+
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.9);
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    width: 90%;
+    max-width: 43.75rem;
+}
+
+.close {
+    position: absolute;
+    top: 1rem;
+    right: 2.1875rem;
+    color: #f1f1f1;
+    font-size: 2.5rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ========================================= */
+/*          10. About Us Page Styles         */
+/* ========================================= */
+.page-hero {
+    text-align: center;
+    padding: 2rem 1rem;
+    background-color: rgba(5, 166, 177, 0.9);
+    border: 3px solid #ffffff;
+    border-radius: 15px;
+    color: #fff;
+    margin: 2rem 0;
+    box-shadow: 0 8px 20px rgb(55, 128, 165);
+}
+
+.page-hero h1 {
+    font-size: clamp(2rem, 8vw, 3.5rem);
+    color: #f39c12;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+    margin-bottom: 1rem;
+}
+
+.breadcrumb {
+    font-size: 1rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    display: inline-block;
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+}
+
+.breadcrumb a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .breadcrumb a:hover {
+        color: #f39c12;
+        text-decoration: underline;
+    }
+}
+
+.about-content {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.about-content h2, .about-content h3 {
+    word-wrap: break-word;
+}
+
+.about-content h2 {
+    font-size: clamp(1.5rem, 5vw, 2rem);
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #f39c12;
+    padding-bottom: 0.5rem;
+    color: #333;
+}
+
+.about-content h3 {
+    font-size: clamp(1.2rem, 4vw, 1.5rem);
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #f39c12;
+    padding-bottom: 0.5rem;
+    color: #333;
+}
+
+.about-content p {
+    margin-bottom: 1rem;
+    word-wrap: break-word;
+}
+
+/* ================================================= */
+/*          11. Responsive Media Queries             */
+/* ================================================= */
+@media (max-width: 768px) {
+    nav {
+    .search-container {
+        width: 100%; /* Allow search to take full width */
+        margin-top: 0.5rem;
+    }
+
+    .grid-item-image-placeholder {
+        height: 8rem;
+    }
+    .grid-item-title {
+        font-size: 0.9rem;
+    }
+    .grid-item-description {
+        font-size: 0.8rem;
+    }
+}
+}
+
+@media (max-width: 480px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+    
+    /* ================== यहाँ बदलाव किया गया है ================== */
+    /* हमने इस हिस्से को यहाँ से हटा दिया है ताकि कार्ड पूरी चौड़ाई ले सके */
+    /*
+    .grid-item {
+        max-width: 90%; 
+        margin-left: auto;
+        margin-right: auto;
+    }
+    */
+    /* =========================================================== */
+}
+
+/* ========================================= */
+/*       12. Subtle Page Content Animation   */
+/* ========================================= */
+
+@keyframes slideInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
